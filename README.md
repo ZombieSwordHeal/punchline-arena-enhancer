@@ -32,4 +32,4 @@ Ready to boost your display performance? Head over to the releases page to downl
 ---
 
 *Disclaimer: Overclocking your monitor's refresh rate beyond specifications can occasionally cause display instability or artifacts. Use at your own risk and apply increments gradually.*
-                         
+                          
